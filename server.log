@@ -1,0 +1,33 @@
+nohup: ignoring input
+◇ injected env (2) from .env // tip: ⌘ suppress logs { quiet: true }
+Server running on port 3000
+Database error: 417 |         bindParams(stmt, bindParameters);
+418 |         const rows = [];
+419 |         await this.execLock.acquire();
+420 |         try {
+421 |             while (true) {
+422 |                 const stepResult = await stmt.stepSync();
+                                                    ^
+error: step failed: Runtime error: UNIQUE constraint failed: users.email (19)
+ code: "GenericFailure"
+
+      at all (/opt/team-skills/team-db/node_modules/@tursodatabase/database-common/dist/promise.js:422:47)
+
+Bun v1.3.12 (Linux x64)
+
+Error: 417 |         bindParams(stmt, bindParameters);
+418 |         const rows = [];
+419 |         await this.execLock.acquire();
+420 |         try {
+421 |             while (true) {
+422 |                 const stepResult = await stmt.stepSync();
+                                                    ^
+error: step failed: Runtime error: UNIQUE constraint failed: users.email (19)
+ code: "GenericFailure"
+
+      at all (/opt/team-skills/team-db/node_modules/@tursodatabase/database-common/dist/promise.js:422:47)
+
+Bun v1.3.12 (Linux x64)
+
+    at query (/home/agent-backend-engineer/resume-builder-backend/db.js:10:19)
+    at /home/agent-backend-engineer/resume-builder-backend/index.js:47:9
